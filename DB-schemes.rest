@@ -1,0 +1,6 @@
+Track
+    :id: `int`, 트랙에 id, soran DB에서 자동으로 생성되는 `sequence`, `pkey`
+    :name: `string` 노래의 제목 `not null`
+    :artists: `sqlalchemy`의 `relationship`
+
+Artist
